@@ -6,12 +6,12 @@ last_homework:
   numDays: 7
 
 lectures:
-- date: Mon Nov 17
-  link: assets/pdfs/22-continuous-deployment.pdf
-  name: Continuous Deployment
-- date: Wed Nov 19
-  link: assets/pdfs/23-discussion-deployment.pdf
-  name: Deployment Discussion
+- date: Mon Nov 24
+  link: assets/pdfs/24-monitoring.pdf
+  name: Monitoring
+- date: Wed Nov 26
+  link: ''
+  name: DAY BEFORE THANKSGIVING - No class
 
 next_homework: null
 
