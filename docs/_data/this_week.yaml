@@ -6,12 +6,12 @@ last_homework:
   numDays: 7
 
 lectures:
-- date: Mon Nov 24
-  link: assets/pdfs/24-monitoring.pdf
-  name: Monitoring
-- date: Wed Nov 26
+- date: Mon Dec 01
   link: ''
-  name: DAY BEFORE THANKSGIVING - No class
+  name: Class Wrapup + Project Presentations
+- date: Wed Dec 03
+  link: ''
+  name: Project Presentations
 
 next_homework: null
 
