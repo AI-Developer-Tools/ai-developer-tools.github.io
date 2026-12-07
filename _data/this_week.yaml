@@ -1,0 +1,18 @@
+last_homework:
+  date: Mon Nov 10
+  deadline: November 18, 2025 11:59pm
+  link: assignments/HW6
+  name: Deployment Reflection
+  numDays: 7
+
+lectures:
+- date: Mon Dec 01
+  link: ''
+  name: Class Wrapup + Project Presentations
+- date: Wed Dec 03
+  link: ''
+  name: Project Presentations
+
+next_homework: null
+
+recitation: null
