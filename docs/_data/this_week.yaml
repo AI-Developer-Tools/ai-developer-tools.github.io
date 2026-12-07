@@ -5,13 +5,7 @@ last_homework:
   name: Deployment Reflection
   numDays: 7
 
-lectures:
-- date: Mon Dec 01
-  link: ''
-  name: Class Wrapup + Project Presentations
-- date: Wed Dec 03
-  link: ''
-  name: Project Presentations
+lectures: []
 
 next_homework: null
 
